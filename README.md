@@ -8,7 +8,7 @@
 
 ## 요구 사항
 
-- Windows : `Windows 11 이상`
+- Windows : `Windows 11 이상(x64 아키텍처 전용)`
 
 ## 다운로드
 
