@@ -16,7 +16,7 @@
 재개 일정이 확정되거나 서비스가 정상화되는 대로 별도 공지로 다시 안내드리겠습니다.
 중단 기간 중 앱 내 공지 확인이 원활하지 않을 수 있으니, 최신 소식은 아래 채널에서 확인해 주세요.
 
-- [공식홈페이지]([https://github.com/3yearscurry/Busan_Bus_Information](https://github.com/3yearscurry/Busan_Bus_Arrival_Information))
+- [공식홈페이지](https://github.com/3yearscurry/Busan_Bus_Information](https://github.com/3yearscurry/Busan_Bus_Arrival_Information)
 
 이용에 불편을 드려 죄송합니다.
 
